@@ -1,0 +1,17 @@
+# Data and models
+data/*.csv
+data/raw/
+models/*.pkl
+models/*.h5
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Env
+.env
+venv/
+
+# OS
+.DS_Store
